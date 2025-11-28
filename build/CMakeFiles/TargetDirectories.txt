@@ -1,0 +1,9 @@
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/Experimental.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/Nightly.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/Continuous.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/NightlyMemoryCheck.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/demo.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/PACKAGE.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/13507/Desktop/rules for chess/build/CMakeFiles/ZERO_CHECK.dir
